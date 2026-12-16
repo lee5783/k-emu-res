@@ -30,6 +30,9 @@ covers/nes/originals/10 Yard Fight (1985-08-30)(Irem)(JP).jpg
 covers/nes/thumbnails/10 Yard Fight (1985-08-30)(Irem)(JP).jpg
 ```
 
+Games that have no libretro-thumbnails entry use their plain title, for example
+`covers/nes/originals/Galaxy Patrol.jpg`.
+
 ## Regenerating
 
 The images are produced by a script in the private K-EMU server repository. It reads the
@@ -42,6 +45,15 @@ The NES box art comes from
 [libretro-thumbnails](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System)
 (`Named_Boxarts`, commit `a1f028d118bf78a748e386400ab205711361bfd3`), converted to JPG here; the
 thumbnails are also resized.
+
+The covers of the free homebrew games in [`lee5783/k-emu-games`](https://github.com/lee5783/k-emu-games/tree/main/nes)
+(`Falling`, `Galaxy Patrol`, `Minekart Madness`, `Nesgame`) are not from libretro-thumbnails. They
+show each game's own screen, captured from the ROM in that repository: `Falling` is the title
+screenshot published by its author (tragicmuffin, `assets/Title - Day Mode.png` in
+[xram64/falling-nes](https://github.com/xram64/falling-nes)), `Minekart Madness` is its title
+screen, and `Galaxy Patrol` and `Nesgame`, which have no title screen, are a gameplay frame with the
+game's name added. The games and their screens are MIT-licensed by their authors (Riley Lannon,
+Luiz Sampaio, tragicmuffin, Matthew Hughson); see each game's `LICENSE` in `k-emu-games`.
 
 libretro-thumbnails publishes no licence for these images, so this repository grants none either.
 The box art belongs to its publishers and is included only to identify the games. If you own a
